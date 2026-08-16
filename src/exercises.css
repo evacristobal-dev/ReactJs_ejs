@@ -1,0 +1,168 @@
+/* Home */
+
+ul.index-list {
+    list-style: none;
+
+    button {
+    background: none;
+    border: none;
+    padding: .25rem;
+    color: black;
+    cursor: pointer;
+
+        &:hover {
+            color:blueviolet;
+        }
+    }
+}
+
+/* Cambiador bg */
+
+.btn-bg {
+    margin: 20px 0;
+    padding: 8px 20px;
+    border-radius: 5px;
+
+    &:hover {
+        color:beige;
+        background-color: grey;
+    }
+}
+
+/* Contador de Clics */
+
+.contador {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.btn-clics {
+    margin: 20px 0;
+    padding: 8px 20px;
+    border-radius: 5px;
+
+    &:hover {
+        color:beige;
+        background-color: grey;
+    }
+}
+
+/* Lista Dinámica */
+
+input {
+    margin-right: .5rem;
+}
+
+ul.items-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+/* Filtro en tiempo real */
+
+ul.lista li {
+    list-style: none;
+    margin: .5rem;
+}
+
+/* Calculadora sencilla */
+
+.operations {
+    margin-top: .5rem;
+}
+
+.btn-calc {
+    margin: 5px;
+    padding: 3px 8px;
+    cursor: pointer;
+}
+
+/* Temporizador */
+
+.btn-temp {
+    margin: 5px;
+    padding: 3px 10px;
+    cursor: pointer;
+}
+
+/* Generador contraseñas */
+
+.btn-generar {
+    margin: 5px;
+    padding: 0 10px;
+}
+
+/* Contador palabras y caracteres */
+
+textarea.parrafo {
+    width: 50%;
+    height: 100px;
+    font-size: 16px;
+    padding: 10px;
+    resize: vertical;
+}  
+
+/* Lista tareas LocalStorage */
+
+.container-tareas {
+    width: 400px;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,.2);
+}
+
+.input-container {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        input#taskInput {
+            flex: 1;
+            padding: 8px;
+        }
+
+        .btn-task {
+            padding: 8px 12px;
+            cursor: pointer;
+        }
+
+        ul#taskList {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul#taskList li {
+            display: flex;
+            align-items: center;
+            padding: 8px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        ul#taskList li span {
+            margin-left: 10px;
+            flex: 1;
+        }
+
+        .completed {
+            text-decoration: line-through;
+            color: gray;
+        }
+
+        .clear-btn {
+            width: 100%;
+            margin-top: 15px;
+            background: rgb(19, 177, 53);
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .clear-btn:hover {
+            background: rgb(13, 106, 8);
+        }
